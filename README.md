@@ -10,16 +10,12 @@ I enjoy building reliable applications, working with databases, and solving soft
 - **Backend:** Spring Boot, Node.js, Express.js, Laravel
 - **Frontend:** React, React Native
 - **Database:** MySQL, PostgreSQL
+- **API Development:** REST APIs, API Integration, Swagger
 - **Messaging:** RabbitMQ, AmazonMQ
 - **Tools:** Git, GitHub
 
 ### Currently Exploring
 
-- Large Language Model (LLM) APIs
+- LLM APIs
 - Retrieval-Augmented Generation (RAG)
 - AI-powered applications
-
-### Connect
-
-- [LinkedIn](https://www.linkedin.com/in/yasminnabila/)
-- [GitHub](https://github.com/yasminnabila)
